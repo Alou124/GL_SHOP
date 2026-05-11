@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        nav a:hover {
+            color: gold;
+            transition: 0.3s;
+        }
+        .card:hover{
+            transition: 0.5s;
+            transform: scale(1.1) rotateY(10deg);
+            box-shadow: gray 0 10px 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="bg-dark shadow" style="background-color: rgba(26, 40, 51);">
+
+        <nav class="container d-flex flex-column flex-md-row 
+            justify-content-between 
+            align-items-center 
+            py-3 gap-3">
+
+            <img src="IMAGE/GL Shop logo 2.png" class="img-fluid rounded-circle" style="max-width:90px;" alt="Logo">
+            <h2 class="text-white m-0 fw-bold">
+                GL-TECH SHOP
+            </h2>
+
+            <!-- Menu -->
+            <ul class="d-flex flex-column flex-sm-row 
+           list-unstyled 
+           m-0 
+           gap-3 gap-sm-4 
+           text-center">
+
+                <li>
+                    <a href="#" class="text-white text-decoration-none fw-semibold">
+                        Produits
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#panier" class="text-white text-decoration-none fw-semibold">
+                        Panier
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+    <div class="text-center">
+        <h1>LISTES DES ARTICES</h1>
+    </div>
+    <div class="container">
+        <div class="d-flex flex-wrap gap-4 justify-content-center" id="liste-article">
+        </div>
+        <div class="card shadow m-3" id="panier">
+            <h1 class="fw-bold text-center">PANIER 🛒</h1>
+        </div>
+        <div id="cash"></div>
+    </div>
+</body>
+<script src="script.js"></script>
+
+
+</html>
